@@ -9,6 +9,8 @@ API REST para gestionar tareas personales, construida con **FastAPI**. Cada usua
 - SQLAlchemy (SQLite)
 - JWT (python-jose) y hash de contraseñas con bcrypt
 - Pytest
+- SQLAlchemy con PostgreSQL (SQLite para pruebas)
+- Docker y Docker Compose
 
 ## Funcionalidades
 
@@ -43,6 +45,13 @@ python -c "import secrets; print(secrets.token_hex(32))"
 ```bash
 uvicorn app.main:app --reload
 ```
+### Con Docker
+
+```bash
+docker compose up --build
+```
+
+La API quedará en `http://127.0.0.1:8000/docs`.
 
 Abre `http://127.0.0.1:8000/docs` para probar la API.
 
