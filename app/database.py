@@ -13,3 +13,9 @@ def get_db():
         yield db
     finally:
         db.close()
+
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./todo.db")
