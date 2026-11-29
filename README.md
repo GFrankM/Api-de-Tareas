@@ -46,7 +46,7 @@ uvicorn app.main:app --reload
 
 Abre `http://127.0.0.1:8000/docs` para probar la API.
 
-## Pruebas
+## 10 pruebas automatizadas con pytest (registro, login, CRUD y aislamiento entre usuarios)
 
 ```bash
 pytest
